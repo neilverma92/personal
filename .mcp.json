@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lenny": {
+      "type": "http",
+      "url": "https://lenny-mcp.onrender.com/mc"
+    }
+  }
+}
